@@ -127,7 +127,7 @@ const LoginView = () => {
 
         {/* تذييل */}
         <div className="text-center mt-6 text-white text-sm">
-          <p className="drop-shadow-lg">© 2026 RestoCaféZMennan - جميع الحقوق محفوظة</p>
+          <p className="drop-shadow-lg">© 2026 RestoCaféZM Mennan & Baguerri Projet - جميع الحقوق محفوظة</p>
         </div>
       </div>
     </div>
